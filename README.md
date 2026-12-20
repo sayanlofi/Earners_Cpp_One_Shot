@@ -2,7 +2,7 @@
 
 A structured, beginner-friendly roadmap for **C++ FULL Course in 12 Hours | From Basic to Advanced**, organized to make browsing code examples and revising concepts faster.
 
-> **Credit & Attribution:** All code files, explanations, and teaching materials belong to **Raghav Garg sir** and the **Earners LAPTOP** / **Physics Wallah** team. This `README.md` is a student contribution intended to improve navigation and readability without altering the original instructional intent.
+> **Credit & Attribution:** All code files, explanations, and teaching materials belong to **Raghav Garg sir** and the **Earners LAPTOP** / **Physics Wallah** team. This `README.md` and the file's arrangement is a student contribution intended to improve navigation and readability without altering the original instructional intent.
 
 ## Official Resources
 
